@@ -1,0 +1,134 @@
+{
+  "sample": {
+    "event_count": 65,
+    "start": "2018-01-31",
+    "end": "2025-12-10",
+    "horizons": [
+      1,
+      2,
+      5
+    ]
+  },
+  "horizons": {
+    "1": {
+      "n": 65,
+      "mean": -0.0002651148171113611,
+      "median": 0.0020134027202409754,
+      "hit_rate": 0.5076923076923077,
+      "mean_max_adverse_excursion": -0.0054255984304906,
+      "bootstrap_ci95": [
+        -0.004196370684668483,
+        0.003505220914549771
+      ],
+      "matched_day_randomization_p": 0.8693768743752083,
+      "placebo_mean": 0.0006243980212164985,
+      "holm_adjusted_p": 1.0,
+      "robustness": {
+        "horizon": 1,
+        "winsorized_mean": -0.0004847632857399753,
+        "mean_excluding_emergency_2020": -0.001797734170318239,
+        "mean_2018_2021": 0.000564426102140927,
+        "mean_2022_2025": -0.0011205788900902833,
+        "sign_test_p": 1.0
+      }
+    },
+    "2": {
+      "n": 65,
+      "mean": -0.003163635041962168,
+      "median": 0.001576866921584985,
+      "hit_rate": 0.5846153846153846,
+      "mean_max_adverse_excursion": -0.009607206856302036,
+      "bootstrap_ci95": [
+        -0.007756681172768633,
+        0.0011421550572615802
+      ],
+      "matched_day_randomization_p": 0.17227590803065645,
+      "placebo_mean": 0.0012964379692487142,
+      "holm_adjusted_p": 0.5168277240919694,
+      "robustness": {
+        "horizon": 2,
+        "winsorized_mean": -0.002942113687558532,
+        "mean_excluding_emergency_2020": -0.0033913588289075708,
+        "mean_2018_2021": -0.006911260077460908,
+        "mean_2022_2025": 0.0007011032758959083,
+        "sign_test_p": 0.21453919400817842
+      }
+    },
+    "5": {
+      "n": 65,
+      "mean": -0.0021972842336144853,
+      "median": -0.0007257616394585886,
+      "hit_rate": 0.47692307692307695,
+      "mean_max_adverse_excursion": -0.01720702533292453,
+      "bootstrap_ci95": [
+        -0.008677570781487095,
+        0.004026382412113843
+      ],
+      "matched_day_randomization_p": 0.6657780739753415,
+      "placebo_mean": 0.003145568536217732,
+      "holm_adjusted_p": 1.0,
+      "robustness": {
+        "horizon": 5,
+        "winsorized_mean": -0.00180295719985163,
+        "mean_excluding_emergency_2020": -0.0006104755973325689,
+        "mean_2018_2021": -0.008102666360847744,
+        "mean_2022_2025": 0.003892641085094812,
+        "sign_test_p": 0.8043170001933986
+      }
+    }
+  },
+  "robustness": [
+    {
+      "horizon": 1,
+      "winsorized_mean": -0.0004847632857399753,
+      "mean_excluding_emergency_2020": -0.001797734170318239,
+      "mean_2018_2021": 0.000564426102140927,
+      "mean_2022_2025": -0.0011205788900902833,
+      "sign_test_p": 1.0
+    },
+    {
+      "horizon": 2,
+      "winsorized_mean": -0.002942113687558532,
+      "mean_excluding_emergency_2020": -0.0033913588289075708,
+      "mean_2018_2021": -0.006911260077460908,
+      "mean_2022_2025": 0.0007011032758959083,
+      "sign_test_p": 0.21453919400817842
+    },
+    {
+      "horizon": 5,
+      "winsorized_mean": -0.00180295719985163,
+      "mean_excluding_emergency_2020": -0.0006104755973325689,
+      "mean_2018_2021": -0.008102666360847744,
+      "mean_2022_2025": 0.003892641085094812,
+      "sign_test_p": 0.8043170001933986
+    }
+  ],
+  "source": {
+    "source": "Yahoo Finance public chart endpoint",
+    "downloaded_utc": "2026-11-06T02:40:44.702763+00:00",
+    "start": "2006-09-29",
+    "end": "2026-09-28",
+    "observations": 5029,
+    "tickers": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "TLT",
+      "GLD",
+      "EFA",
+      "EEM",
+      "VNQ"
+    ],
+    "sha256": {
+      "SPY.yahoo.json": "0f8cd6ecc38e293cc819272b416b61d258b4866a879da8277886a33cfc73fb71",
+      "QQQ.yahoo.json": "a83709959a8f484eaf0122250b8889a80c373edc0bfc3fa9732602e24ddc6c76",
+      "IWM.yahoo.json": "3e22bd0deef34106528fd2ee2c24eb3e63f497b38a507728195dd4047ba60bb9",
+      "TLT.yahoo.json": "f1e488cc23bad6217b8d9dc4f9697791cb2fd17d27194b270835ee6e027fcd0b",
+      "GLD.yahoo.json": "ad71118a6a0062fa9ec5feb2998953694dc05a1cff4a1ff75ee431a3947ff499",
+      "EFA.yahoo.json": "88839c2b897affcf2ae9dac69aa610c00fe5eafb4efe97eb2300c0de34ea503a",
+      "EEM.yahoo.json": "64122aa23c77ad85a104ce18c6a19c81c849c4f403632fd92265938c3b1201c7",
+      "VNQ.yahoo.json": "5651b039a9bb34f464bed5e025f7bdb03aa30daf34eb1cb4a5dd0daad5947be3"
+    }
+  },
+  "identification": "Conditional association using daily closes; not a causal or intraday announcement estimate."
+}
